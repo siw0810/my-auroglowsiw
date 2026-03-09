@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart | AuroGlow</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>AuroGlow Shopping Cart</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+    </nav>
+</header>
+
+<section class="cart-section">
+    <div class="cart-container">
+        <h2>Your Selected Glow</h2>
+        
+        <table class="cart-table">
+            <thead>
+                <tr>
+                    <th>Product</th>
+                    <th>Price</th>
+                    <th>Quantity</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td colspan="4" style="text-align:center;">Loading your cart...</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="cart-summary">
+            <h3 id="cart-total">Total Amount: Rs. 0.00</h3>
+            
+            <button class="checkout-btn" onclick="checkout()">Proceed to Checkout</button>
+            <br>
+            <button onclick="clearFullCart()" style="background: #666; margin-top: 10px; font-size: 12px; padding: 5px 10px; color: white; border: none; cursor: pointer;">Empty Cart</button>
+        </div>
+    </div>
+</section>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
